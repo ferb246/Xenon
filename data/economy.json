@@ -1,0 +1,26 @@
+{
+  "401508569649774622": {
+    "userId": "401508569649774622",
+    "gold": 10533,
+    "totalEarned": 619,
+    "totalSpent": 85,
+    "lastDaily": 1780253669370,
+    "createdAt": "2026-05-31T18:46:29.900Z"
+  },
+  "1462952059031785547": {
+    "userId": "1462952059031785547",
+    "gold": 20,
+    "totalEarned": 20,
+    "totalSpent": 0,
+    "lastDaily": null,
+    "createdAt": "2026-06-01T17:40:15.319Z"
+  },
+  "1511436296751419511": {
+    "userId": "1511436296751419511",
+    "gold": 5,
+    "totalEarned": 5,
+    "totalSpent": 0,
+    "lastDaily": null,
+    "createdAt": "2026-06-02T19:09:38.023Z"
+  }
+}

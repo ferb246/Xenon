@@ -1,0 +1,19 @@
+{
+  "name": "xenon-bot",
+  "version": "1.0.0",
+  "description": "Modularny bot ekonomiczny na Discord.js v14",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["discord", "bot", "economy", "rpg", "modular"],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "winston": "^3.11.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "uuid": "^9.0.0"
+  }
+}

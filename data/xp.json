@@ -1,0 +1,26 @@
+{
+  "401508569649774622": {
+    "userId": "401508569649774622",
+    "xp": 1158,
+    "level": 45,
+    "totalXpEarned": 100158,
+    "lastMessageXp": null,
+    "createdAt": "2026-05-31T18:47:31.322Z"
+  },
+  "1462952059031785547": {
+    "userId": "1462952059031785547",
+    "xp": 15,
+    "level": 1,
+    "totalXpEarned": 15,
+    "lastMessageXp": null,
+    "createdAt": "2026-06-01T17:40:15.320Z"
+  },
+  "1511436296751419511": {
+    "userId": "1511436296751419511",
+    "xp": 2,
+    "level": 1,
+    "totalXpEarned": 2,
+    "lastMessageXp": null,
+    "createdAt": "2026-06-02T19:09:38.024Z"
+  }
+}

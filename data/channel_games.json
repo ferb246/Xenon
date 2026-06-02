@@ -1,0 +1,95 @@
+{
+  "state": {
+    "counting": {
+      "current": 30,
+      "lastUserId": "401508569649774622",
+      "userCooldowns": {},
+      "lastCorrectNumber": 30,
+      "scores": {
+        "401508569649774622": 11
+      },
+      "leaderboardMessageId": "1511074675269308487"
+    },
+    "wordChain": {
+      "lastWord": "lider",
+      "usedWords": [
+        "slowo",
+        "owoc",
+        "cyrograf",
+        "farba",
+        "ananas",
+        "seks",
+        "skurwysyn",
+        "nogi",
+        "inni",
+        "ikonka",
+        "ale",
+        "ekierka"
+      ],
+      "userCooldowns": {
+        "401508569649774622": 1780338743706
+      },
+      "scores": {
+        "401508569649774622": 26,
+        "1462952059031785547": 3
+      },
+      "recentWords": [
+        "rak",
+        "kowal",
+        "lider"
+      ],
+      "leaderboardMessageId": "1511047312485646527"
+    },
+    "quiz": {
+      "currentQuestion": {
+        "pytanie": "Jak nazywa się rosyjska mapa z FS 17?",
+        "odpowiedzi": [
+          "Sosnovka",
+          "sosnovka",
+          "rosja mapa"
+        ]
+      },
+      "answered": true,
+      "questionMessageId": "1511074444867539206",
+      "winnerMessageId": null,
+      "usedQuestions": [
+        57
+      ],
+      "userCooldowns": {},
+      "timerEnd": 1780342220866,
+      "scores": {
+        "401508569649774622": 3,
+        "1462952059031785547": 1
+      },
+      "leaderboardMessageId": "1511058854086053888"
+    },
+    "hangman": {
+      "word": "ogień",
+      "guessed": [
+        "w",
+        "a",
+        "e"
+      ],
+      "lives": 5,
+      "gameActive": true,
+      "leaderboardMessageId": "1511069762472640544",
+      "userCooldowns": {
+        "401508569649774622": 1780338581269
+      },
+      "wordMessageId": "1511071206755926186",
+      "timerEnd": 1780338512119,
+      "usedWords": [
+        "ogień"
+      ]
+    },
+    "koloFortuny": {
+      "lobby": [],
+      "games": {},
+      "scores": {
+        "401508569649774622": 1
+      },
+      "leaderboardMessageId": "1511446719341269133",
+      "userCooldowns": {}
+    }
+  }
+}
